@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    background-color: #0c0923;
+    justify-content: space-evenly;  /* alinha os elementos um em cada canto da página*/ 
+    font-size: 1.5rem;
+    color: #f5fbff;
+    padding: 30px;
+    align-items: center; /* alinha os elementos na vertical */
+    font-family: inherit;
+    display:flex;
+}
+ul{
+    display: flex;
+    list-style: none; /* tira as bolinhas da lista */
+    gap: 80px; /* espaço entre itens */
+    align-items: center;
+}
+.logo{
+    width: 200px;
+}
